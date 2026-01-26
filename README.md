@@ -22,7 +22,7 @@ I am a Datamatiker Online student at UCL Erhvervsakademi og Professionshøjskole
 
 ## <img src="https://unpkg.com/feather-icons/dist/icons/tool.svg" width="18" style="vertical-align: middle; margin-right:6px;" alt="tools icon" /> Skills & Tools
 
-<h3 align="left">Languages and Tools:</h3>
+<h3 align="left">Languages and Tools i have touched:</h3>
 <p align="left">
  <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a>
  <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a>
@@ -54,7 +54,7 @@ I am a Datamatiker Online student at UCL Erhvervsakademi og Professionshøjskole
 
 **UCL Erhvervsakademi og Professionshøjskole** — Datamatiker Online (current)  
 
-**Copenhagen Business Academy** — Lyngby, Denmark (2015-2017)  Bachelors in Service, Hospitality and Tourism  
+**Copenhagen Business Academy** — Denmark (2015-2017)  Bachelors in Service, Hospitality and Tourism  
 - Methodology, Service Industry, Organizational Development, Business Development, Service Economics, Communication  
 - Electives: Tourism / Hospitality Management, Experiential Development  
 - Thesis: Establishment of “The Plug” — concept development, budgeting, strategy
