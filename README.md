@@ -14,7 +14,7 @@
 <details>
 <summary style="font-weight:bold; cursor:pointer;">About my profile</summary>
 
-I am a Datamatiker Online student at UCL Erhvervsakademi og Professionshøjskole. I am excited to start my career in the world of IT, with a fresh and open mind in learning new technologies and frameworks.  
+I am Data Scientist  
 
 </details>
 
@@ -52,7 +52,7 @@ I am a Datamatiker Online student at UCL Erhvervsakademi og Professionshøjskole
 <details>
 <summary style="font-weight:bold; cursor:pointer;">My academic background</summary>
 
-**UCL Erhvervsakademi og Professionshøjskole** — Datamatiker Online (current)  
+**UCL Erhvervsakademi og Professionshøjskole** — Datamatiker Online 
 
 **Copenhagen Business Academy** — Denmark (2015-2017)  Bachelors in Service, Hospitality and Tourism  
 - Methodology, Service Industry, Organizational Development, Business Development, Service Economics, Communication  
@@ -69,7 +69,7 @@ I am a Datamatiker Online student at UCL Erhvervsakademi og Professionshøjskole
 ## <img src="https://unpkg.com/feather-icons/dist/icons/mail.svg" width="18" style="vertical-align: middle; margin-right:6px;" alt="contact icon" /> Contact
 
 <p align="center">
-  <a href="mailto:Ricketts@gmail.com"><img src="https://img.shields.io/badge/Email-Ricketts%40gmail.com-0E3950?style=for-the-badge&logo=gmail" alt="Email badge" /></a>
+  <a href="mailto:Hidden@hidden.com"><img src="https://img.shields.io/badge/Email-Ricketts%40gmail.com-0E3950?style=for-the-badge&logo=gmail" alt="Email badge" /></a>
   &nbsp;
   <a href="https://github.com/JonathanJarl"><img src="https://img.shields.io/badge/GitHub-JonathanJarl-181717?style=for-the-badge&logo=github" alt="GitHub badge" /></a>
 </p>
