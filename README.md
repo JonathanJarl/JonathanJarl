@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2500&pause=800&color=FFFFFF&background=0E3950&center=true&vCenter=true&width=780&lines=Computer+Science+Student,+UCL+5th+semester;Currently+in+internship;I+am+a+Datamatiker+Online+student+at+UCL" alt="Animated Typing Text" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2500&pause=800&color=FFFFFF&background=0E3950&center=true&vCenter=true&width=780&lines=Computer+Science,+INTERNATIONALLY+EDUCATED;Currently+in+Freelance" alt="Animated Typing Text" />
 </p>
 
 ---
