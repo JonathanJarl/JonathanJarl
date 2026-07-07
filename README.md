@@ -69,7 +69,7 @@ I am Data Scientist
 ## <img src="https://unpkg.com/feather-icons/dist/icons/mail.svg" width="18" style="vertical-align: middle; margin-right:6px;" alt="contact icon" /> Contact
 
 <p align="center">
-  <a href="mailto:Hidden@hidden.com"><img src="https://img.shields.io/badge/Email-Ricketts%40gmail.com-0E3950?style=for-the-badge&logo=gmail" alt="Email badge" /></a>
+  <a href="mailto:Hidden@hidden.com"><img src="https://img.shields.io/badge/Email-Hidden%40Hidden.com-0E3950?style=for-the-badge&logo=gmail" alt="Email badge" /></a>
   &nbsp;
   <a href="https://github.com/JonathanJarl"><img src="https://img.shields.io/badge/GitHub-JonathanJarl-181717?style=for-the-badge&logo=github" alt="GitHub badge" /></a>
 </p>
